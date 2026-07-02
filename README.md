@@ -83,8 +83,8 @@
 
 ## 📫 Connect With Me
 
-* 💼 LinkedIn: **Add your LinkedIn profile here**
-* 📧 Email: **Add your email here**
+* 💼 LinkedIn: **www.linkedin.com/in/amrritt18**
+* 📧 Email: **amrritt1804@gmail.com**
 
 ---
 
