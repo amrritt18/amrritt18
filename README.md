@@ -55,7 +55,7 @@
 * 👁️ Computer Vision with OpenCV
 * 🤖 ROS2 Robotics Applications
 * 📊 Machine Learning Projects
-* 🤖 Generative AI & LangChain Projects *(Coming Soon)*
+* 🤖 Generative AI & LangChain Projects 
 
 ---
 
