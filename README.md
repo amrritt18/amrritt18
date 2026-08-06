@@ -85,7 +85,7 @@ An end-to-end Machine Learning project for identifying phishing and malicious ne
 
 **Tech:** `Python` `Scikit-learn` `Pandas` `NumPy` `Machine Learning` `MLOps`
 
-🔗 **Repository:** `Add repository link`
+🔗 **Repository:** `[Add repository link](https://github.com/amrritt18/Network-Security.git)`
 
 ---
 
@@ -111,7 +111,7 @@ Deep Learning-based medical image segmentation project exploring multiple semant
 
 **Tech:** `Python` `TensorFlow` `Keras` `OpenCV` `Deep Learning`
 
-🔗 **Repository:** `Add repository link`
+🔗 **Repository:** `[Add repository link](https://github.com/amrritt18/OCT_PROJECT_MTECH_PROJECT.git)`
 
 ---
 
@@ -129,7 +129,7 @@ Machine Learning system designed to recognize speakers using audio features extr
 
 **Tech:** `Python` `Machine Learning` `Audio Processing` `Scikit-learn`
 
-🔗 **Repository:** `Add repository link`
+🔗 **Repository:** `[Add repository link](https://github.com/amrritt18/Speaker-Recognition-using-Machine-Learning.git)`
 
 ---
 
@@ -148,7 +148,7 @@ Projects exploring the integration of **Computer Vision, AI, and Robotics** for 
 
 **Tech:** `ROS2` `Python` `OpenCV` `Computer Vision` `Robotics`
 
-🔗 **Repository:** `Add repository link`
+🔗 **Repository:** `Coming soon`
 
 ---
 
@@ -168,7 +168,7 @@ Building Generative AI applications using Large Language Models and modern LLM f
 
 **Tech:** `Python` `LangChain` `LLMs` `RAG` `AI Agents`
 
-🔗 **Repository:** `Add repository link`
+🔗 **Repository:** `[Add repository link](https://github.com/amrritt18/Q-A-Chatbot-Groq.git)`
 
 ---
 
