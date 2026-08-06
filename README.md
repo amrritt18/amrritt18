@@ -85,7 +85,26 @@ An end-to-end Machine Learning project for identifying phishing and malicious ne
 
 **Tech:** `Python` `Scikit-learn` `Pandas` `NumPy` `Machine Learning` `MLOps`
 
-🔗 **Repository:** `[Add repository link](https://github.com/amrritt18/Network-Security.git)`
+🔗 **Repository:** [View Repository](https://github.com/amrritt18/Network-Security)
+
+---
+
+## 🪖 AI-Powered Military Intelligence Dashboard
+
+An AI-driven analytics and visualization dashboard designed to analyze military-related data and transform complex information into meaningful operational insights.
+
+**Highlights**
+
+* Interactive military data visualization dashboard
+* AI-assisted analysis of structured operational data
+* Data preprocessing and exploratory analysis
+* Visualization of important patterns, trends, and indicators
+* Interactive analytical interface for easier interpretation of complex datasets
+* Integration of data analytics and AI concepts into a practical dashboard application
+
+**Tech:** `Python` `Data Analytics` `Pandas` `NumPy` `Machine Learning` `Data Visualization` `Streamlit`
+
+🔗 **Repository:** [View Repository](https://github.com/amrritt18/Military-Intelligence-Dashboard.git)
 
 ---
 
@@ -111,7 +130,7 @@ Deep Learning-based medical image segmentation project exploring multiple semant
 
 **Tech:** `Python` `TensorFlow` `Keras` `OpenCV` `Deep Learning`
 
-🔗 **Repository:** `[Add repository link](https://github.com/amrritt18/OCT_PROJECT_MTECH_PROJECT.git)`
+🔗 **Repository:** [View Repository](https://github.com/amrritt18/OCT_PROJECT_MTECH_PROJECT)
 
 ---
 
@@ -129,7 +148,7 @@ Machine Learning system designed to recognize speakers using audio features extr
 
 **Tech:** `Python` `Machine Learning` `Audio Processing` `Scikit-learn`
 
-🔗 **Repository:** `[Add repository link](https://github.com/amrritt18/Speaker-Recognition-using-Machine-Learning.git)`
+🔗 **Repository:** [View Repository](https://github.com/amrritt18/Speaker-Recognition-using-Machine-Learning)
 
 ---
 
@@ -168,7 +187,7 @@ Building Generative AI applications using Large Language Models and modern LLM f
 
 **Tech:** `Python` `LangChain` `LLMs` `RAG` `AI Agents`
 
-🔗 **Repository:** `[Add repository link](https://github.com/amrritt18/Q-A-Chatbot-Groq.git)`
+🔗 **Repository:** [View Repository](https://github.com/amrritt18/Q-A-Chatbot-Groq)
 
 ---
 
